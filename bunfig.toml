@@ -4,3 +4,60 @@ linker = "isolated"
 [run]
 # equivalent to `bun --bun` for all `bun run` commands
 bun = true
+
+[fmt]
+flavor = "oxfmt"
+ignorePatterns = ["dist/**"]
+sortImports = true
+
+[lint]
+# Also turns on typescript-eslint's recommended rules that need types.
+typeAware = true
+plugins = ["@nojaf/oxlint-plugin-annotate-non-primitives"]
+ignorePatterns = ["dist/**"]
+
+[lint.rules]
+"no-use-before-define" = "error"
+"nojaf/annotate-non-primitives" = "error"
+"typescript/consistent-return" = "error"
+"typescript/explicit-function-return-type" = "error"
+"typescript/no-restricted-types" = [
+  "error",
+  { types = { Omit = { message = "Omit is banned. Define a new type explicitly." }, Pick = { message = "Pick is banned. Define a new type explicitly." }, ReturnType = { message = "ReturnType is banned. Use the concrete type directly." } } },
+]
+"promise/always-return" = "error"
+"promise/no-return-wrap" = "error"
+"promise/param-names" = "error"
+"promise/catch-or-return" = "error"
+"promise/no-nesting" = "warn"
+"promise/no-promise-in-callback" = "warn"
+"promise/no-callback-in-promise" = "warn"
+"promise/no-new-statics" = "error"
+"promise/valid-params" = "warn"
+"promise/no-multiple-resolved" = "error"
+# On by default in oxlint, but not in Bun, and not covered by `bun check`.
+"no-caller" = "warn"
+"no-eval" = "warn"
+"no-useless-rename" = "warn"
+"react/error-boundaries" = "warn"
+"react/forward-ref-uses-ref" = "warn"
+"react/globals" = "warn"
+"react/immutability" = "warn"
+"react/incompatible-library" = "warn"
+"react/jsx-props-no-spread-multi" = "warn"
+"react/no-children-prop" = "warn"
+"react/no-danger-with-children" = "warn"
+"react/preserve-manual-memoization" = "warn"
+"react/purity" = "warn"
+"react/refs" = "warn"
+"react/set-state-in-effect" = "warn"
+"react/set-state-in-render" = "warn"
+"react/static-components" = "warn"
+"react/use-memo" = "warn"
+"react/void-dom-elements-no-children" = "warn"
+"react/void-use-memo" = "warn"
+"typescript/no-meaningless-void-operator" = "warn"
+"typescript/no-misused-spread" = "warn"
+"typescript/no-useless-default-assignment" = "warn"
+"typescript/no-useless-empty-export" = "warn"
+"typescript/require-array-sort-compare" = "warn"

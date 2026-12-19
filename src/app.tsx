@@ -1,20 +1,21 @@
 import { type JSX, useEffect, useState } from "react";
+
 import { ButtonToggle } from "./button-toggle.tsx";
 import { ChordsInScale } from "./chords-in-scale.tsx";
 import { Fretboard, noteHighlighter } from "./fretboard.tsx";
 import { IntervalQuiz } from "./interval-quiz.tsx";
 import {
-  type Chord,
-  type Note,
-  type Scale,
-  type Step,
   allNotes,
+  type Chord,
   chordForNote,
   chordName,
   chromaticRing,
   majorScalePattern,
   makeScale,
   minorScalePattern,
+  type Note,
+  type Scale,
+  type Step,
   urlEncodeNote,
   urlEncodeScalePattern,
 } from "./music.ts";

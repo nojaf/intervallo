@@ -1,5 +1,6 @@
 import type { JSX } from "react";
-import { type Note, type Scale, chordForNote, chordName } from "./music.ts";
+
+import { chordForNote, chordName, type Note, type Scale } from "./music.ts";
 import { NoteDot } from "./note-colors.tsx";
 
 type ChordsInScaleProps = {

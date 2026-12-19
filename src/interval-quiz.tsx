@@ -1,6 +1,7 @@
 import { type JSX, type ReactNode, useEffect, useMemo, useState } from "react";
+
 import { ButtonToggle } from "./button-toggle.tsx";
-import { type Note, type Scale, chromaticRing, semitonesBetween } from "./music.ts";
+import { chromaticRing, type Note, type Scale, semitonesBetween } from "./music.ts";
 import { NoteDot } from "./note-colors.tsx";
 import { ScaleCircle } from "./scale-circle.tsx";
 
@@ -30,7 +31,7 @@ function getAudioContext(): AudioContext {
 
 function playNote(note: Note, octave: number): Promise<void> {
   const ctx: AudioContext = getAudioContext();
-  const frequency: number = NOTE_FREQUENCIES[note]! * Math.pow(2, octave - 4);
+  const frequency: number = NOTE_FREQUENCIES[note] * Math.pow(2, octave - 4);
   const now: number = ctx.currentTime;
 
   const oscillator: OscillatorNode = ctx.createOscillator();
@@ -294,7 +295,7 @@ export function IntervalQuiz({ scale }: IntervalQuizProps): JSX.Element {
           </p>
         );
       default:
-        throw new Error(String(phase satisfies never as never));
+        throw new Error(String(phase satisfies never));
     }
   }
 

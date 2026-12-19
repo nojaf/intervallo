@@ -1,6 +1,7 @@
 import "./index.css";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
+
 import { App } from "./app.tsx";
 import { type Note, type Step, urlDecodeNote, urlDecodeScalePattern } from "./music.ts";
 

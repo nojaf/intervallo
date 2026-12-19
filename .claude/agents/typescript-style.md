@@ -180,4 +180,4 @@ When invoked with a list of files (or a general request to review):
 
 - **Never modify any files** — you are read-only. Report issues, don't fix them.
 - Only review `.ts` files.
-- Focus on the style rules listed above. Don't nitpick formatting that oxfmt handles.
+- Focus on the style rules listed above. Don't nitpick formatting that `bun fmt` handles.

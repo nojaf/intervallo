@@ -3,134 +3,102 @@
 // For a full list of overridable settings, and general information on folder-specific settings,
 // see the documentation: https://zed.dev/docs/configuring-zed#settings-files
 {
-  "lsp": {
-    "oxlint": {
-      "initialization_options": {
-        "settings": {
-          "configPath": null,
-          "run": "onType",
-          "disableNestedConfig": false,
-          "fixKind": "safe_fix",
-          "unusedDisableDirectives": "deny"
-        }
-      }
-    },
-    "oxfmt": {
-      "initialization_options": {
-        "settings": {
-          "fmt.configPath": null,
-          "run": "onSave"
-        }
-      }
-    }
-  },
   "languages": {
     "CSS": {
       "format_on_save": "on",
       "prettier": {
         "allowed": false
       },
-      "formatter": [
-        {
-          "language_server": {
-            "name": "oxfmt"
-          }
+      "formatter": {
+        "external": {
+          "command": "bun",
+          "arguments": ["fmt", "--stdin-filepath", "{buffer_path}"]
         }
-      ]
+      }
     },
     "HTML": {
       "format_on_save": "on",
       "prettier": {
         "allowed": false
       },
-      "formatter": [
-        {
-          "language_server": {
-            "name": "oxfmt"
-          }
+      "formatter": {
+        "external": {
+          "command": "bun",
+          "arguments": ["fmt", "--stdin-filepath", "{buffer_path}"]
         }
-      ]
+      }
     },
     "JavaScript": {
       "format_on_save": "on",
       "prettier": {
         "allowed": false
       },
-      "formatter": [
-        {
-          "language_server": {
-            "name": "oxfmt"
-          }
-        },
-        {
-          "code_action": "source.fixAll.oxc"
+      "formatter": {
+        "external": {
+          "command": "bun",
+          "arguments": ["fmt", "--stdin-filepath", "{buffer_path}"]
         }
-      ]
+      }
     },
     "JSON": {
       "format_on_save": "on",
       "prettier": {
         "allowed": false
       },
-      "formatter": [
-        {
-          "language_server": {
-            "name": "oxfmt"
-          }
+      "formatter": {
+        "external": {
+          "command": "bun",
+          "arguments": ["fmt", "--stdin-filepath", "{buffer_path}"]
         }
-      ]
+      }
     },
     "JSONC": {
       "format_on_save": "on",
       "prettier": {
         "allowed": false
       },
-      "formatter": [
-        {
-          "language_server": {
-            "name": "oxfmt"
-          }
+      "formatter": {
+        "external": {
+          "command": "bun",
+          "arguments": ["fmt", "--stdin-filepath", "{buffer_path}"]
         }
-      ]
+      }
     },
     "Markdown": {
       "format_on_save": "on",
       "prettier": {
         "allowed": false
       },
-      "formatter": [
-        {
-          "language_server": {
-            "name": "oxfmt"
-          }
+      "formatter": {
+        "external": {
+          "command": "bun",
+          "arguments": ["fmt", "--stdin-filepath", "{buffer_path}"]
         }
-      ]
+      }
     },
     "TypeScript": {
       "format_on_save": "on",
       "prettier": {
         "allowed": false
       },
-      "formatter": [
-        {
-          "language_server": {
-            "name": "oxfmt"
-          }
+      "formatter": {
+        "external": {
+          "command": "bun",
+          "arguments": ["fmt", "--stdin-filepath", "{buffer_path}"]
         }
-      ]
+      }
     },
     "TSX": {
       "format_on_save": "on",
       "prettier": {
         "allowed": false
       },
-      "formatter": [
-        {
-          "language_server": {
-            "name": "oxfmt"
-          }
+      "formatter": {
+        "external": {
+          "command": "bun",
+          "arguments": ["fmt", "--stdin-filepath", "{buffer_path}"]
         }
-      ]
+      }
     }
   }
 }

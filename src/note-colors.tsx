@@ -1,4 +1,5 @@
 import type { JSX } from "react";
+
 import type { Note } from "./music.ts";
 
 // One color per note, defined in index.css as --color-note-*. The hues run around the

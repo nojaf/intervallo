@@ -9,7 +9,9 @@ This is a fun side-project to learn about Music Theory and how it fits on the gu
 ### Commands
 
 - `bun run dev` - Starts Vite dev server
-- `bun run ci` - Run after each code edit to assert code quality
+- `bun run ci` - Run after each code edit to assert code quality. It only checks: types, lint and formatting
+- `bun fmt` - Formats all files
+- `bun lint --fix` - Fixes lint problems where it can
 
 ## Styling
 

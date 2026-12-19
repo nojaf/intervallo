@@ -51,7 +51,7 @@ const noteUrlMap: Record<Note, string> = {
 
 const urlNoteMap: Record<string, Note> = Object.fromEntries(
   Object.entries(noteUrlMap).map(([k, v]) => [v, k as Note]),
-) as Record<string, Note>;
+);
 
 export function urlEncodeNote(note: Note): string {
   return noteUrlMap[note];

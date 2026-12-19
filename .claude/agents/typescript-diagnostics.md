@@ -14,26 +14,26 @@ After being invoked, follow these steps in order:
 ### 1. Format the code
 
 ```bash
-bun run fmt
+bun fmt
 ```
 
-This auto-formats all TypeScript source files using oxfmt. It must run before any diagnostics check.
+This auto-formats all source files. It must run before any diagnostics check.
 
 ### 2. Type-check
 
 ```bash
-bun run build
+bun check
 ```
 
-This runs `tsgo` (the TypeScript Go compiler). If the output contains errors, report each error with file path, line number, and message. Stop here if there are errors.
+This runs Bun's built-in type checker. If the output contains errors, report each error with file path, line number, and message. Stop here if there are errors.
 
 ### 3. Lint
 
 ```bash
-bun run lint
+bun lint
 ```
 
-This runs `oxlint` with the project's rules (`.oxlintrc.json`). Report any warnings or errors with file path, line number, and description.
+This runs Bun's built-in linter with the project's rules (`[lint]` in `bunfig.toml`). Report any warnings or errors with file path, line number, and description.
 
 ### 4. Report results
 

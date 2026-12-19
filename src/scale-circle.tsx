@@ -1,5 +1,6 @@
 import type { JSX } from "react";
-import { type Note, type Scale, chordForNote, chordName, semitonesBetween } from "./music.ts";
+
+import { chordForNote, chordName, type Note, type Scale, semitonesBetween } from "./music.ts";
 import { noteColor, rootRing } from "./note-colors.tsx";
 
 function isThirdOrFifth(scale: Scale, activeNote: Note | undefined, note: Note): boolean {

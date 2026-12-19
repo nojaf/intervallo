@@ -1,23 +1,24 @@
-import { useMemo, useState, type ChangeEvent, type JSX, type ReactNode } from "react";
-import { type Highlighter, type NoteHighlight, Fretboard } from "./fretboard.tsx";
+import { type ChangeEvent, type JSX, type ReactNode, useMemo, useState } from "react";
+
+import { Fretboard, type Highlighter, type NoteHighlight } from "./fretboard.tsx";
 import {
   type Chord,
-  type Note,
-  type Scale,
   chordForNote,
   chordName,
   chordShortName,
   chromaticRing,
+  type Note,
+  type Scale,
 } from "./music.ts";
 import { NoteDot } from "./note-colors.tsx";
 import {
   type ChordVoicing,
+  defaultPositionFinderConfig,
+  findPositionSolutions,
   type PositionSolution,
   STANDARD_TUNING,
   type StringFret,
   type Voicing,
-  defaultPositionFinderConfig,
-  findPositionSolutions,
 } from "./voicings.ts";
 
 type MultiButtonToggleProps<T> = {

@@ -34,6 +34,6 @@
     // During debug
     "noErrorTruncation": true
   },
-  "include": ["src/**/*.ts", "src/**/*.tsx", "lint-rules/**/*.ts"],
+  "include": ["src/**/*.ts", "src/**/*.tsx"],
   "exclude": ["node_modules", "dist", "src/**/*.res.jsx"]
 }

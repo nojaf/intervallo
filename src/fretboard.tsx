@@ -1,5 +1,6 @@
 import type { JSX } from "react";
-import { type Note, chromaticRing } from "./music.ts";
+
+import { chromaticRing, type Note } from "./music.ts";
 import { noteColor, rootRing } from "./note-colors.tsx";
 
 export type NoteHighlight = "root" | "grayed-out" | "regular" | "label" | "hidden" | "muted";

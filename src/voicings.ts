@@ -1,4 +1,4 @@
-import { type Chord, type Note, chromaticRing } from "./music.ts";
+import { type Chord, chromaticRing, type Note } from "./music.ts";
 
 /** A single note played on one string at a specific fret (0 = open string). */
 export type StringFret = {
